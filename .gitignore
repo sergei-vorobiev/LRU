@@ -1,0 +1,11 @@
+# Compiled binaries
+a.out
+*.out
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Editor directories
+.vscode/
